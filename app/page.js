@@ -11,9 +11,9 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <div className="container app-layout">
-        <aside className="sidebar mb-20">
-          <ProfileCard  className=''/>
+      <div className="container  -mt-40  app-layout">
+        <aside className="sidebar ">
+          <ProfileCard className="" />
         </aside>
         <main className="main-content">
           <Hero />
@@ -21,7 +21,7 @@ export default function Home() {
           <Projects />
           <Experience />
           <Tools />
-          
+
           <Footer />
         </main>
       </div>
