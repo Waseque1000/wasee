@@ -7,7 +7,7 @@ const highlights = [
   "💻 1+ Year Professional Development Experience",
   "💼 Former Front-End Developer at Softvence",
   "🚀 Full Stack MERN Developer",
-  "🌍 Based in Dhaka, Bangladesh",
+  "Also proficient at Shopify, WordPress, and other CMS platforms",
   "🎓 Passionate Self-Learner",
   "🤝 Strong Communication & Team Collaboration",
   "📈 Focused on Scalable Solutions",
