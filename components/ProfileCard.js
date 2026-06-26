@@ -4,18 +4,23 @@ import { motion } from "framer-motion";
 import { Flame } from "lucide-react";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import img from "../public/web.jpeg";
+import img1 from "./../public/hero.jpeg";
 
 export default function ProfileCard() {
   return (
     <motion.div
-      className="profile-card -mt-40 "
+      className="profile-card -mt-40"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
+      style={{
+        border: "1px solid rgba(255, 255, 255, 0.12)", // subtle border
+        borderRadius: "16px",
+      }}
     >
       <div className="profile-card-img-bg  ">
         <img
-          src={img.src || "/web.jpeg"}
+          src={img1.src || "/hero.jpeg"}
           alt="Waseque Arafat"
           style={{
             width: "100%",
@@ -31,8 +36,7 @@ export default function ProfileCard() {
             left: 0,
             right: 0,
             bottom: 0,
-            backgroundImage:
-              "radial-gradient(circle, rgba(255,255,255,0.2) 2px, transparent 2px)",
+
             backgroundSize: "16px 16px",
             opacity: 0.5,
             pointerEvents: "none",

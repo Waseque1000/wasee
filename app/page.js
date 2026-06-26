@@ -18,6 +18,7 @@ export default function Home() {
         <main className="main-content">
           <Hero />
           <About />
+          <Experience />
           <Projects />
           <Experience />
           <Tools />
