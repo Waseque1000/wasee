@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section>
       <div className="stacked-header-container">
-        <h1 className="stacked-header-white mt-20">FULL STACK</h1>
+        <h1 className="stacked-header-white">FULL STACK</h1>
         <h1 className="stacked-header-dark">DEVELOPER</h1>
       </div>
 

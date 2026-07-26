@@ -3,13 +3,12 @@
 import { motion } from "framer-motion";
 import { Flame } from "lucide-react";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
-import img from "../public/web.jpeg";
-import img1 from "./../public/hero.jpeg";
+import img1 from "../public/hero.jpeg";
 
 export default function ProfileCard() {
   return (
     <motion.div
-      className="profile-card -mt-40"
+      className="profile-card"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
@@ -18,7 +17,7 @@ export default function ProfileCard() {
         borderRadius: "16px",
       }}
     >
-      <div className="profile-card-img-bg  ">
+      <div className="profile-card-img-bg">
         <img
           src={img1.src || "/hero.jpeg"}
           alt="Waseque Arafat"
@@ -80,7 +79,7 @@ export default function ProfileCard() {
 
       <p
         style={{
-          color: "#555",
+          color: "var(--text-secondary)",
           fontSize: "0.9rem",
           marginBottom: "2rem",
           lineHeight: 1.5,
@@ -99,9 +98,10 @@ export default function ProfileCard() {
         }}
       >
         <a
-          href="https://linkedin.com/in/wasequearafat"
+          href="https://www.linkedin.com/in/waseque-arafat/"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
           style={{
             padding: "0.5rem",
             background: "rgba(244, 108, 56, 0.1)",
@@ -111,9 +111,10 @@ export default function ProfileCard() {
           <FaLinkedin size={18} />
         </a>
         <a
-          href="https://github.com/wasequearafat"
+          href="https://github.com/Waseque1000"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
           style={{
             padding: "0.5rem",
             background: "rgba(244, 108, 56, 0.1)",
@@ -123,7 +124,8 @@ export default function ProfileCard() {
           <FaGithub size={18} />
         </a>
         <a
-          href="mailto:your-email@example.com"
+          href="mailto:wasequework@gmail.com"
+          aria-label="Send email"
           style={{
             padding: "0.5rem",
             background: "rgba(244, 108, 56, 0.1)",
@@ -134,7 +136,7 @@ export default function ProfileCard() {
         </a>
       </div>
 
-      <p style={{ fontSize: "0.75rem", color: "#888" }}>📍 Dhaka, Bangladesh</p>
+      <p style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>📍 Dhaka, Bangladesh</p>
     </motion.div>
   );
 }

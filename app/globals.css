@@ -151,6 +151,26 @@ button {
   }
 }
 
+.showcase-row {
+  gap: 2rem !important;
+}
+
+@media (max-width: 768px) {
+  .showcase-row {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  .showcase-row > div:first-child {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+  }
+
+  .showcase-row p {
+    max-width: 100% !important;
+  }
+}
+
 /* Profile Card */
 .profile-card {
   background-color: var(--card-bg);
@@ -166,7 +186,7 @@ button {
 .profile-card-img-bg {
   background-color: var(--accent-orange);
   border-radius: 16px;
-  /* padding: 5px; */
+  overflow: hidden;
   width: 100%;
   margin-bottom: 1.5rem;
   position: relative;

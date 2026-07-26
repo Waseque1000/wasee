@@ -14,27 +14,37 @@ export default function Footer() {
         Need help with a project, collaboration, consultation, startup idea, or freelance opportunity? Choose a convenient date and time, and I'll get back to you as soon as possible.
       </p>
 
-      <motion.form 
+      <motion.form
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
         style={{ marginBottom: '4rem' }}
+        onSubmit={(e) => {
+          e.preventDefault();
+          const form = e.currentTarget;
+          const data = new FormData(form);
+          const name = data.get('name');
+          const email = data.get('email');
+          const message = data.get('message');
+          window.location.href = `mailto:wasequework@gmail.com?subject=Meeting Request from ${name}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
+          form.reset();
+        }}
       >
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
           <div>
-            <label className="form-label">Full Name</label>
-            <input type="text" className="form-input" placeholder="Your Name" />
+            <label className="form-label" htmlFor="name">Full Name</label>
+            <input type="text" id="name" name="name" className="form-input" placeholder="Your Name" required />
           </div>
           <div>
-            <label className="form-label">Email Address</label>
-            <input type="email" className="form-input" placeholder="Your@email.com" />
+            <label className="form-label" htmlFor="email">Email Address</label>
+            <input type="email" id="email" name="email" className="form-input" placeholder="Your@email.com" required />
           </div>
         </div>
 
         <div>
-          <label className="form-label">Message</label>
-          <textarea className="form-textarea" placeholder="Message" rows="5" style={{ resize: 'vertical' }}></textarea>
+          <label className="form-label" htmlFor="message">Message</label>
+          <textarea id="message" name="message" className="form-textarea" placeholder="Message" rows="5" style={{ resize: 'vertical' }} required></textarea>
         </div>
 
         <button type="submit" className="btn-primary" style={{ padding: '1rem' }}>
