@@ -41,7 +41,7 @@ export default function Hero() {
               marginBottom: "0.25rem",
             }}
           >
-            1.5+
+            2.5+
           </h2>
           <p
             style={{

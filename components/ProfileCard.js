@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Flame } from "lucide-react";
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaDownload } from "react-icons/fa";
 import img1 from "../public/hero.jpeg";
 
 export default function ProfileCard() {
@@ -136,6 +136,36 @@ export default function ProfileCard() {
         </a>
       </div>
 
+      <a
+        href="https://drive.google.com/file/d/1qYuAYNN6I8P1ZDVHKkOxS96l4dNYQvPb/view?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{
+          display: "inline-flex",
+          alignItems: "center",
+          gap: "8px",
+          padding: "10px 22px",
+          borderRadius: "8px",
+          background: "var(--accent-orange)",
+          color: "#fff",
+          textDecoration: "none",
+          fontSize: "0.875rem",
+          fontWeight: 600,
+          marginBottom: "1rem",
+          transition: "opacity 0.2s, transform 0.2s",
+        }}
+        onMouseEnter={(e) => {
+          e.currentTarget.style.opacity = "0.85";
+          e.currentTarget.style.transform = "translateY(-1px)";
+        }}
+        onMouseLeave={(e) => {
+          e.currentTarget.style.opacity = "1";
+          e.currentTarget.style.transform = "translateY(0)";
+        }}
+      >
+        <FaDownload size={14} />
+        Download CV
+      </a>
       <p style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>📍 Dhaka, Bangladesh</p>
     </motion.div>
   );

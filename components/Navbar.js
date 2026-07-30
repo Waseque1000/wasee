@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Home, FolderGit2, Briefcase, Wrench, User } from "lucide-react";
+import { Home, FolderGit2, Briefcase, Wrench, User, FileText } from "lucide-react";
 import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
 
@@ -19,6 +19,16 @@ export default function Navbar() {
       <Link href="#experience" className="nav-icon" aria-label="Experience"><Briefcase size={20} /></Link>
       <Link href="#tools" className="nav-icon" aria-label="Tools"><Wrench size={20} /></Link>
       <Link href="#about" className="nav-icon" aria-label="About"><User size={20} /></Link>
+      <a
+        href="https://drive.google.com/file/d/1qYuAYNN6I8P1ZDVHKkOxS96l4dNYQvPb/view?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="nav-icon"
+        aria-label="Download CV"
+        title="Download CV"
+      >
+        <FileText size={20} />
+      </a>
       <div style={{ width: '1px', height: '24px', backgroundColor: 'var(--border-color)', margin: '0 0.5rem' }} aria-hidden="true"></div>
       <ThemeToggle />
     </motion.nav>
