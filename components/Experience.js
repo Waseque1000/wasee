@@ -25,7 +25,7 @@ export default function Experience() {
   return (
     <section id="experience" className="section">
       <div className="stacked-header-container">
-        <h2 className="stacked-header-white" style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)' }}>1 YEAR OF</h2>
+        <h2 className="stacked-header-white" style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)' }}>2.5 YEAR OF</h2>
         <h2 className="stacked-header-dark" style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)' }}>EXPERIENCE</h2>
       </div>
 
